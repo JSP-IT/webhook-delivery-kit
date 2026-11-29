@@ -1,6 +1,7 @@
 # Webhook Delivery Kit
 
 [![CI](https://github.com/JSP-IT/webhook-delivery-kit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JSP-IT/webhook-delivery-kit/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/JSP-IT/webhook-delivery-kit)](https://github.com/JSP-IT/webhook-delivery-kit/releases)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 An embeddable .NET library for reliable **outbound** webhook delivery: persist a message, and the library
