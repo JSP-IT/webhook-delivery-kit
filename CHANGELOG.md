@@ -6,6 +6,9 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- Dependabot configuration: weekly NuGet package updates and monthly GitHub Actions updates.
+
 ## [0.1.0] - 2026-11-27
 
 Initial MVP.
