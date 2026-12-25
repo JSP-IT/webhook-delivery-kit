@@ -1,0 +1,4 @@
+# Secret scanning configuration (gitleaks), used by .github/workflows/security.yml.
+# The default rules, without exceptions.
+[extend]
+useDefault = true
